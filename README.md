@@ -103,7 +103,7 @@ smb: \> ls
 .X11-unix DH 0 Mon Dec 7 17:09:01 2026
 4558_jsvc_up R 0 Mon Dec 7 17:09:24 2026
 .X0-lock HR 11 Mon Dec 7 17:09:01 2026]
-![Resultado do Medusa no SMB](images/images/dvwa-medusa-result.png)
+![Resultado do Medusa no SMB](images/images/smb-medusa-result.png)
 O que isso prova
 A enumeração anônima do SMB entregou a lista de usuários
 antes de qualquer senha, e o spraying encontrou contas
