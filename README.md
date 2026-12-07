@@ -68,7 +68,6 @@ Testei manualmente na página Brute Force do DVWA, com admin / password, e apare
 ![Resultado do Medusa no DVWA](images/images/dvwa-medusa-result.png)
 O que isso prova
 O formulário do DVWA em Low não tem bloqueio por tentativas, nem CAPTCHA, nem token anti-CSRF. Com uma wordlist pequena, o Medusa testa as senhas uma a uma até acertar, e a senha password é uma das mais comuns — por isso estava na lista.
-Fix DVWA image reference in README
 Cenário 3 — Password spraying em SMB com Medusa
 Ambiente: Kali Linux 192.168.56.102 atacando o Metasploitable2
 192.168.56.101, em rede Host-Only 192.168.56.0/24, no VirtualBox.
