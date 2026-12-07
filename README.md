@@ -65,6 +65,7 @@ O Medusa testou 123456 (1 de 4) e admin (2 de 4), e encontrou a senha em passwor
 2026-12-07 17:24:53 ACCOUNT FOUND: [web-form] Host: 192.168.56.101 User: admin Password: password [SUCCESS]
 Validação do acesso
 Testei manualmente na página Brute Force do DVWA, com admin / password, e apareceu "Welcome to the password protected area admin".
-!Resultado do Medusa no DVWA
+![Resultado do Medusa no DVWA](images/images/dvwa-medusa-result.png)
 O que isso prova
 O formulário do DVWA em Low não tem bloqueio por tentativas, nem CAPTCHA, nem token anti-CSRF. Com uma wordlist pequena, o Medusa testa as senhas uma a uma até acertar, e a senha password é uma das mais comuns — por isso estava na lista.
+Fix DVWA image reference in README
